@@ -11,7 +11,12 @@ class Solution {
             if(val==1){
                 return -1;
             }
-            ans=ans+(val+2)/3;
+            else if(val%3==0){
+                ans+=(val/3);
+            }
+            else{
+                ans=ans+(val/3)+1;
+            }
         }
         return ans;
     }
